@@ -1,0 +1,19 @@
+# Private configuration and secrets
+config.py
+.env
+
+# Database and backups
+bot_data.json
+bot_data.json.bak
+*.jsonl
+*.session
+*.session-journal
+
+# Logs, temporary files and runtime state
+.darkself_logs/
+.darkself_shard_reload*
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env/
